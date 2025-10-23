@@ -14,7 +14,7 @@ const codComision = 'web16 2025 módulo 2'
       <main className="container">
         <Teoria></Teoria>
         {/* <Teoria   /> */}
-        <Conceptos codComision={codComision}></Conceptos>
+        <Conceptos codComision={codComision} tema='React' version={19}></Conceptos>
       </main>
     </>
   );
