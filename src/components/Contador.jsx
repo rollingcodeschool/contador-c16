@@ -4,17 +4,18 @@ const Contador = () => {
 const [numero, setNumero] = useState(0)
 //let numero = 1
 
-const sumar = ()=>{
-    //numero++ // numero = numero + 1
-   setNumero(numero + 1)
-}
+// const sumar = ()=>{
+//     //numero++ // numero = numero + 1
+//    setNumero(numero + 1)
+// }
 
     return (
         <section className="text-center">
             <h2>Contador</h2>
             <div className="d-flex justify-content-center">
-                <button className="btn btn-primary" onClick={sumar}>+</button>
+                <button className="btn btn-primary" onClick={()=>setNumero(numero + 1)}>+</button>
                 <p className="fs-3 mx-3">{numero}</p>
+                {/* realizar de tarea el decrementar */}
                 <button className="btn btn-danger">-</button>
             </div>
         </section>
