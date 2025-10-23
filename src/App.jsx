@@ -1,9 +1,10 @@
 import Conceptos from "./components/Conceptos";
+import Contador from "./components/Contador";
 import Teoria from "./components/Teoria";
 
 function App() {
-// aqui iria la logica del componente
-const codComision = 'web16 2025 módulo 2'
+  // aqui iria la logica del componente
+  const codComision = "web16 2025 módulo 2";
 
   return (
     // aqui tambien puedo agregar logica
@@ -14,7 +15,12 @@ const codComision = 'web16 2025 módulo 2'
       <main className="container">
         <Teoria></Teoria>
         {/* <Teoria   /> */}
-        <Conceptos codComision={codComision} tema='React' version={19}></Conceptos>
+        <Conceptos
+          codComision={codComision}
+          tema="React"
+          version={19}
+        ></Conceptos>
+        <Contador></Contador>
       </main>
     </>
   );
